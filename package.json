@@ -1,0 +1,13 @@
+{
+  "name": "prime_check",
+  "version": "1.0.0",
+  "description": "This module is used to determine whether a given number is prime.",
+  "license": "MIT",
+  "author": "Abel Markos",
+  "keywords": ["prime","prime number", "check prime", "isPrime"],
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
